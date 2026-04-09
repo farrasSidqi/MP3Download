@@ -40,3 +40,9 @@ winget install ffmpeg
 
 # Or download manually from:
 # https://github.com/BtbN/FFmpeg-Builds/releases
+
+bangmaul.web.id
+t.me/eRespond
+
+#### Salam buat anak ku tercinta farras sidqi dan faradina asyfa
+#### Sehat selalu buat kalian
